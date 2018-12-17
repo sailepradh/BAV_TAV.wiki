@@ -11,4 +11,10 @@ There are some earlier study on the comparision of gene expression profiles of B
 Few more paper on comparisions are here:
 
 * [Paper1](https://academic.oup.com/ehjcimaging/article/19/1/3/4318806)
-
+* [Paper2](https://www.nature.com/articles/s41467-018-03252-6)
+* [Paper3](https://www.jci.org/articles/view/44555)
+* [Paper4](https://www.nature.com/articles/nature03940)
+* [Paper5](https://onlinelibrary.wiley.com/doi/full/10.1111/joim.12833)
+* [Paper6](https://www.sciencedirect.com/science/article/pii/S1050173818301117)
+* [Paper7](https://www.nature.com/articles/s41588-018-0265-y)
+* [Paper8](https://www.sciencedirect.com/science/article/pii/S0021915018300662)
