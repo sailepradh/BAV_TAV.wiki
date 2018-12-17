@@ -19,3 +19,5 @@ Few more paper on comparisions are here:
 * [Paper7](https://www.nature.com/articles/s41588-018-0265-y)
 * [Paper8](https://www.sciencedirect.com/science/article/pii/S0021915018300662)
 * [Paper9](https://academic.oup.com/icvts/article/27/1/60/4859663)
+* [Paper10](https://www.ahajournals.org/doi/abs/10.1161/CIRCULATIONAHA.117.029506)
+* [Paper11](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A909DEF3E9FC154B719D8A59EF32C7DA/S1047951118001658a.pdf/clinical_and_pathophysiological_aspects_of_bicuspid_aortic_valve_disease.pdf)
