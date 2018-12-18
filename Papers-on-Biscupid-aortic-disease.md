@@ -18,3 +18,4 @@ Few more paper on comparisions are here:
 
 * [**Paper13 The genetic component of bicuspid aortic valve and aortic dilation. An exome-wide association study**](https://reader.elsevier.com/reader/sd/pii/S0022282816304266?token=438195B1BEAAB655D75C0F22ED57036992309ECCCB30A3EFD04F4FE76D2AE72737E70320F7EB166477E0E16D448F04B3)
 * [**Paper14 Genetic Bases of Bicuspid Aortic Valve: The Contribution of Traditional and High-Throughput Sequencing Approaches on Research and Diagnosis**](https://www.frontiersin.org/articles/10.3389/fphys.2017.00612/full)
+* [**Paper15 Protein-altering and regulatory genetic variants near GATA4 implicated in bicuspid aortic valve**](http://boylelab.org/pubs/Nat_Commun_2017_Yang.pdf)
