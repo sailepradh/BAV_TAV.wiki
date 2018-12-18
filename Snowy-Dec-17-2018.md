@@ -23,3 +23,9 @@ Few more paper on comparisions are here:
 * [**Paper10 GATA6 Regulates Aortic Valve Remodeling, and Its Haploinsufficiency Leads to Right-Left Type Bicuspid Aortic Valve**](https://www.ahajournals.org/doi/abs/10.1161/CIRCULATIONAHA.117.029506)
 * [**Paper11 Clinical and pathophysiological aspects of bicuspid aortic valve disease**](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A909DEF3E9FC154B719D8A59EF32C7DA/S1047951118001658a.pdf/clinical_and_pathophysiological_aspects_of_bicuspid_aortic_valve_disease.pdf)
 * [**Paper12 The pathology and pathobiology of bicuspid aortic valve: State of the art and novel research perspectives**](https://onlinelibrary.wiley.com/doi/full/10.1002/cjp2.21)
+
+### GWAS study on BAV
+
+* [**Paper13 The genetic component of bicuspid aortic valve and aortic dilation. An exome-wide association study**](https://reader.elsevier.com/reader/sd/pii/S0022282816304266?token=438195B1BEAAB655D75C0F22ED57036992309ECCCB30A3EFD04F4FE76D2AE72737E70320F7EB166477E0E16D448F04B3)
+* [**Paper14 Genetic Bases of Bicuspid Aortic Valve: The Contribution of Traditional and High-Throughput Sequencing Approaches on Research and Diagnosis **](https://www.frontiersin.org/articles/10.3389/fphys.2017.00612/full)
+
