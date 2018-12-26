@@ -7,9 +7,9 @@ Youtube links on understanding BAV
 
 Introduction to Bicuspid aortic valve disease
 
-* [**Bicuspid aortic Valve Disease](https://renaissance.stonybrookmedicine.edu/system/files/BAV.pdf)
-* [**Aortic Dilatation in Patients with Bicuspid Aortic Valve](https://www.nejm.org/doi/pdf/10.1056/NEJMra1207059)
-* [**OMIM](https://www.omim.org/entry/109730)
+* [**Bicuspid aortic Valve Disease**](https://renaissance.stonybrookmedicine.edu/system/files/BAV.pdf)
+* [**Aortic Dilatation in Patients with Bicuspid Aortic Valve**](https://www.nejm.org/doi/pdf/10.1056/NEJMra1207059)
+* [**OMIM**](https://www.omim.org/entry/109730)
 
 Few more paper on comparisions are here:
 
