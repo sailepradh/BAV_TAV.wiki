@@ -32,8 +32,10 @@ Few more paper on comparisions are here:
 * [**Cardiovascular calcification: artificial intelligence and big data accelerate mechanistic discovery**](https://www.nature.com/articles/s41569-018-0123-8)
 * [**Calcific aortic stenosis**](https://www.nature.com/articles/nrdp20166)
 * [**Nature search on bicuspid aortic valve**](https://www.nature.com/search?q=bicuspid%20aortic%20valve&order=relevance)
+* [**Cell paper on BAV**](https://www.cell.com/action/doSearch?searchType=quick&searchText=bicuspid+aortic+valve&searchScope=fullSite&occurrences=all&code=cell-site&startPage=1#navigation)
 * [**A Metabolic Basis for Endothelial-to-Mesenchymal Transition**](https://www.cell.com/action/showPdf?pii=S1097-2765%2818%2930039-X)
 * [**Human Disease Modeling Reveals Integrated Transcriptional and Epigenetic Mechanisms of NOTCH1 Haploinsufficiency**](https://www.cell.com/action/showPdf?pii=S0092-8674%2815%2900201-9)
+* [**Coordinating Tissue Interactions: Notch Signaling in Cardiac Development and Disease**](https://www.cell.com/developmental-cell/fulltext/S1534-5807(12)00048-2)
 
 ### GWAS study on BAV
 
