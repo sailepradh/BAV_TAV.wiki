@@ -35,7 +35,25 @@ Few more paper on comparisions are here:
 * [**Cell paper on BAV**](https://www.cell.com/action/doSearch?searchType=quick&searchText=bicuspid+aortic+valve&searchScope=fullSite&occurrences=all&code=cell-site&startPage=1#navigation)
 * [**A Metabolic Basis for Endothelial-to-Mesenchymal Transition**](https://www.cell.com/action/showPdf?pii=S1097-2765%2818%2930039-X)
 * [**Human Disease Modeling Reveals Integrated Transcriptional and Epigenetic Mechanisms of NOTCH1 Haploinsufficiency**](https://www.cell.com/action/showPdf?pii=S0092-8674%2815%2900201-9)
+
 * [**Coordinating Tissue Interactions: Notch Signaling in Cardiac Development and Disease**](https://www.cell.com/developmental-cell/fulltext/S1534-5807(12)00048-2)
+
+* [**MAT2A Mutations Predispose Individuals to Thoracic Aortic Aneurysms**](https://www.cell.com/ajhg/fulltext/S0002-9297(14)00502-3)
+
+* [**Epidemiology of valvular heart disease in the adult**](https://www.nature.com/articles/nrcardio.2010.202)
+
+* [**Aortic Dilatation Associated With Bicuspid Aortic Valve: Relation to Sex, Hemodynamics, and Valve Morphology**](https://www.sciencedirect.com/science/article/pii/S0002914917311232?via%3Dihub)
+
+* [**Notch and interacting signalling pathways in cardiac development, disease, and regeneration**](https://www.nature.com/articles/s41569-018-0100-2)
+
+* [**Cellular and molecular mechanisms of thoracic aortic aneurysms**](https://www.nature.com/articles/nrcardio.2009.191)
+
+* [**MiR-145 expression and rare NOTCH1 variants in bicuspid aortic valve-associated aortopathy**](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0200205)
+
+* [**From genetics to response to injury: vascular smooth muscle cells in aneurysms and dissections of the ascending aorta**](https://academic.oup.com/cardiovascres/article/114/4/578/4816120)
+
+
+
 
 ### GWAS study on BAV
 
