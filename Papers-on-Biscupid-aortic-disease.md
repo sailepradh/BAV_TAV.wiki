@@ -6,6 +6,7 @@ Youtube links on understanding BAV
 
 
 
+
 Introduction to Bicuspid aortic valve disease
 
 * [**Bicuspid aortic Valve Disease**](https://renaissance.stonybrookmedicine.edu/system/files/BAV.pdf)
@@ -13,6 +14,7 @@ Introduction to Bicuspid aortic valve disease
 * [**OMIM**](https://www.omim.org/entry/109730)
 * [**BAV Pubmed**](https://www.ncbi.nlm.nih.gov/pubmed?cmd=link&linkname=pubmed_pubmed&uid=16025100,15234422)
 * [**BAVCON**](http://www.bav-con.org)
+* [**The Pathogenetic Mechanisms at the Basis of Aortopathy Associated with Bicuspid Aortic Valve: Insights from “Omics”, Models of Disease and Emergent Technologies**](https://www.frontiersin.org/research-topics/5221/the-pathogenetic-mechanisms-at-the-basis-of-aortopathy-associated-with-bicuspid-aortic-valve-insight)
 * [**A Roadmap to Investigate the Genetic Basis of Bicuspid Aortic Valve and its Complications
 Insights From the International BAVCon (Bicuspid Aortic Valve Consortium)**](http://www.onlinejacc.org/content/64/8/832)
 
