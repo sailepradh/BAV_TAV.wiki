@@ -3,7 +3,7 @@ Youtube links on understanding BAV
 * [BAV_general_idea](https://www.youtube.com/watch?v=aFRzydam_AE)
 * [State of BAV research](https://www.youtube.com/watch?v=gQ9pvWjYV2k)
 * [On aortic aneurysm and aortic dissection](https://www.youtube.com/watch?v=Bnoo5insrUQ)
-* [BAV Pubmed](https://www.ncbi.nlm.nih.gov/pubmed?cmd=link&linkname=pubmed_pubmed&uid=16025100,15234422)
+
 
 
 Introduction to Bicuspid aortic valve disease
@@ -11,6 +11,10 @@ Introduction to Bicuspid aortic valve disease
 * [**Bicuspid aortic Valve Disease**](https://renaissance.stonybrookmedicine.edu/system/files/BAV.pdf)
 * [**Aortic Dilatation in Patients with Bicuspid Aortic Valve**](https://www.nejm.org/doi/pdf/10.1056/NEJMra1207059)
 * [**OMIM**](https://www.omim.org/entry/109730)
+* [**BAV Pubmed**](https://www.ncbi.nlm.nih.gov/pubmed?cmd=link&linkname=pubmed_pubmed&uid=16025100,15234422)
+* [**BAVCON**](http://www.bav-con.org)
+* [**A Roadmap to Investigate the Genetic Basis of Bicuspid Aortic Valve and its Complications
+Insights From the International BAVCon (Bicuspid Aortic Valve Consortium)**](http://www.onlinejacc.org/content/64/8/832)
 
 Few more paper on comparisions are here:
 
