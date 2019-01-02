@@ -3,6 +3,7 @@ Youtube links on understanding BAV
 * [BAV_general_idea](https://www.youtube.com/watch?v=aFRzydam_AE)
 * [State of BAV research](https://www.youtube.com/watch?v=gQ9pvWjYV2k)
 * [On aortic aneurysm and aortic dissection](https://www.youtube.com/watch?v=Bnoo5insrUQ)
+* [BAV Pubmed](https://www.ncbi.nlm.nih.gov/pubmed?cmd=link&linkname=pubmed_pubmed&uid=16025100,15234422)
 
 
 Introduction to Bicuspid aortic valve disease
