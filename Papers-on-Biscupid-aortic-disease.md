@@ -5,6 +5,10 @@ Youtube links on understanding BAV
 * [On aortic aneurysm and aortic dissection](https://www.youtube.com/watch?v=Bnoo5insrUQ)
 
 
+Three -dimensional genomics and disease paper
+
+* [**Unraveling the 3D genome: genomics tools for multiscale exploration**](https://www.cell.com/trends/genetics/pdf/S0168-9525(15)00063-3.pdf)
+
 
 
 Introduction to Bicuspid aortic valve disease
